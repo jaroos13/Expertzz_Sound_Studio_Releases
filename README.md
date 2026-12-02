@@ -7,7 +7,8 @@ Designer. It contains built files only. There is no source code here.
 
 - **Latest version (always the newest):**
   [expertzz-cinema-deploy-latest.zip](https://github.com/jaroos13/Expertzz_Sound_Studio_Releases/raw/main/expertzz-cinema-deploy-latest.zip)
-- Older versions are the zip files with a date in the name, listed above.
+- The dated zip above is the same file, named with its release date.
+- Only the newest release is kept here. Older versions are removed when a new one is published.
 
 ## Install on the Laravel site (for the website developer)
 
